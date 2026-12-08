@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>جاري التحويل</title>
+<body style="background:#070b1f;color:#eef1ff;font-family:sans-serif;text-align:center;padding-top:40vh">جاري التحويل…
+<script>
+var seg=location.pathname.split('/')[1];
+var rest=location.pathname.replace('/'+seg,'')+location.search+location.hash;
+fetch('/'+seg+'/index.html?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/url=(https:[^"]+)/);if(m)location.replace(m[1].replace(/\/+$/,'')+rest);else document.body.textContent='الرابط غير متاح'}).catch(function(){document.body.textContent='تعذر التحويل'})
+</script>
