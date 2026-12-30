@@ -1,138 +1,119 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>سوبرنوفا — كل المواقع</title>
-<meta name="description" content="سوبرنوفا — بوت واتساب: لوحة التنصيب، الأوامر، الألعاب، ومواقع البوت.">
-<meta name="theme-color" content="#05040a">
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>قيصر — بوت واتساب باسمك</title>
+<meta name="description" content="قيصر: بوت واتساب عربي لإدارة الجروبات والأوامر والألعاب. تنصيب على رقمك في خطوتين.">
 <style>
-:root{--bg:#05040a;--card:rgba(255,255,255,.035);--line:rgba(167,139,250,.22);--txt:#eceaf6;--dim:#9d9ab8;--ac:#a78bfa;--ok:#5eead4}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:radial-gradient(900px 520px at 80% -10%,rgba(109,40,217,.35),transparent 60%),var(--bg);color:var(--txt);font-family:"Segoe UI",Tahoma,system-ui,sans-serif;min-height:100vh;padding-bottom:30px}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:960px;margin:0 auto;padding:22px 16px 40px}
-.hero{display:flex;align-items:center;gap:14px;padding:18px 0 6px}
-.logo{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:30px;background:radial-gradient(circle at 30% 25%,rgba(167,139,250,.55),rgba(88,28,135,.35));border:2px solid rgba(167,139,250,.5);box-shadow:0 0 26px rgba(139,92,246,.45)}
-.hero h1{font-size:26px;letter-spacing:.5px;background:linear-gradient(180deg,#fff,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--dim);font-size:13px;margin-top:4px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);display:inline-block;margin-inline-end:6px;box-shadow:0 0 8px var(--ok)}
-h2.sec{font-size:14px;color:var(--dim);font-weight:600;margin:26px 4px 12px;letter-spacing:.3px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
-a.card{display:block;border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card);transition:transform .12s ease,border-color .12s ease,background .12s ease}
-a.card:hover,a.card:focus-visible{transform:translateY(-2px);border-color:rgba(167,139,250,.55);background:rgba(139,92,246,.10);outline:none}
-.ic{font-size:22px;line-height:1}
-.card h3{font-size:15.5px;margin:10px 0 6px}
-.card p{color:var(--dim);font-size:12.5px;line-height:1.7;min-height:2.6em}
-.go{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:12.5px;color:var(--ac);font-weight:700}
-.go span{font-size:15px}
-.big{display:flex;gap:12px;flex-wrap:wrap}
-.big a.card{flex:1 1 260px;border-color:rgba(167,139,250,.45);background:linear-gradient(180deg,rgba(139,92,246,.16),rgba(255,255,255,.03))}
-footer{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;color:var(--dim);font-size:12.5px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
-footer a{color:var(--ac)}
-@media(max-width:420px){.hero h1{font-size:22px}.logo{width:56px;height:56px;font-size:26px}.grid{grid-template-columns:1fr 1fr;gap:10px}a.card{padding:13px}.card p{display:none}.card h3{font-size:14px;margin:8px 0 2px}}
+:root{--bg:#0b0d12;--panel:#141824;--panel2:#1b2130;--gold:#e8c06a;--red:#d4463f;--text:#f3efe6;--muted:#a3a8b8}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#1c2233 0%,var(--bg) 60%);color:var(--text);
+font-family:"Segoe UI","Noto Kufi Arabic","Tahoma",system-ui,sans-serif;line-height:1.9;direction:rtl}
+a{color:var(--gold);text-decoration:none}
+.wrap{max-width:900px;margin:0 auto;padding:24px 18px 64px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #2a3143}
+.brand{font-weight:800;letter-spacing:1px}
+.brand b{color:var(--red)}
+nav a{margin-inline-start:16px;color:var(--muted)}
+nav a:hover{color:var(--gold)}
+h1{font-size:30px;margin:28px 0 6px}
+h2{font-size:20px;margin:28px 0 10px;color:var(--gold)}
+p.lead{color:var(--muted);margin:0 0 18px}
+.card{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid #2a3143;border-radius:16px;padding:18px 20px;margin:14px 0}
+.frame{border:1px solid #2a3143;border-radius:16px;padding:16px 18px;background:#101420;
+font-family:"Courier New","Noto Kufi Arabic",monospace;white-space:pre-wrap;margin:0;color:var(--text);line-height:2}
+.btn{display:inline-block;background:linear-gradient(180deg,#e8c06a,#c99a3d);color:#20160a;font-weight:800;
+padding:10px 18px;border-radius:10px;border:0;cursor:pointer;font-size:16px}
+.btn.ghost{background:transparent;border:1px solid #3a4358;color:var(--text)}
+label{display:block;margin:14px 0 6px;color:var(--muted)}
+input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #333c52;background:#0d1119;color:var(--text);font-size:16px}
+input:focus{outline:2px solid var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.stat{font-size:26px;font-weight:800;color:var(--gold)}
+.muted{color:var(--muted)}
+.mono{direction:ltr;unicode-bidi:isolate;font-family:"Courier New",monospace}
+code{font-family:"Courier New","Noto Kufi Arabic",monospace;unicode-bidi:isolate;direction:ltr;white-space:nowrap;display:inline-block;color:var(--gold);font-size:16px}
+table.cmds{table-layout:fixed}
+table.cmds td:first-child{width:38%}
+@media(max-width:640px){
+  header.top{flex-wrap:wrap;gap:8px}
+  .brand{font-size:14px;white-space:nowrap}
+  nav a{margin-inline-start:10px;font-size:13px}
+  h1{font-size:22px}
+  table.cmds,table.cmds tbody,table.cmds tr,table.cmds td{display:block;width:100%}
+  table.cmds tr{padding:10px 0;border-bottom:1px solid #262d3d}
+  table.cmds td{border:0;padding:2px 0;text-align:right}
+  table.cmds td:first-child{width:100%}
+}
+.code{font-size:34px;letter-spacing:6px;font-weight:800;color:var(--gold);direction:ltr;text-align:center;margin:18px 0}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:right;padding:10px 8px;border-bottom:1px solid #262d3d;font-size:15px}
+th{color:var(--muted);font-weight:600}
+.err{color:#ff8a80}
+footer{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:600px){h1{font-size:24px}.code{font-size:26px;letter-spacing:4px}}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:6px 0 4px}
+.stats div{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid #2a3143;border-radius:14px;padding:12px 14px;text-align:center}
+.stats span{display:block;color:var(--muted);font-size:13px}
+.note{border-inline-start:3px solid var(--gold);border-radius:10px;background:#12161f;padding:12px 16px;color:var(--muted);margin:16px 0}
 </style>
-</head>
-<body>
-<div class="wrap">
+</head><body><div class="wrap">
+<header class="top">
+  <div class="brand">𝐊𝐀𝐈𝐒𝐄𝐑 ✦ 𝐂𝐀𝐏𝐓𝐀𝐈𝐍</div>
+  <nav>
+    <a href="http://147.135.213.72:20308/install">التنصيب</a>
+    <a href="http://147.135.213.72:20308/commands">الأوامر</a>
+    <a href="http://147.135.213.72:20308/v2">التنصيب v2</a>
+    <a href="http://147.135.213.72:20308/status">الحالة</a>
+  </nav>
+</header>
 
-  <header class="hero">
-    <div class="logo">🧬</div>
-    <div>
-      <h1>سوبرنوفا</h1>
-      <p><span class="dot"></span>بوت واتساب · 1225 أمر · 262 إضافة</p>
-    </div>
-  </header>
+<h1>بوت واتساب باسمك، من غير ما تكتب سطر كود</h1>
+<p class="lead">قيصر بيشيل جروبك: أوامر، ألعاب، إدارة، وأدوات. تنصّب على رقمك في خطوتين.</p>
 
-  <h2 class="sec">التنصيب</h2>
-  <div class="big">
-    <a class="card" href="http://147.135.213.72:20308/">
-      <div class="ic">⚡</div>
-      <h3>لوحة التنصيب</h3>
-      <p>نصّب سوبرنوفا على رقمك في دقيقة: اكتب رقمك، خد كود الربط، وادخله في واتساب.</p>
-      <div class="go">ابدأ التنصيب <span>←</span></div>
-    </a>
-    <a class="card" href="http://147.135.213.72:20308/v2">
-      <div class="ic">🚀</div>
-      <h3>لوحة التنصيب — النسخة التانية</h3>
-      <p>نفس التنصيب بواجهة تانية، لو النسخة الأولى عملت مشكلة معاك.</p>
-      <div class="go">افتح <span>←</span></div>
-    </a>
-  </div>
+<pre class="frame">◇────✦────◇
+✦ ✦ 𝐊𝐀𝐈𝐒𝐄𝐑 ✦ 𝐂𝐀𝐏𝐓𝐀𝐈𝐍 ✦ ✦
+◇────✦────◇
+◇ جاهز يا كابتن
+◇ الأوامر: 141 · الألعاب: 16
+◇ اكتب .قائمة وابدأ
+◇────✦────◇
+𝐊𝐀𝐈𝐒𝐄𝐑 ✦ 𝐂𝐀𝐏𝐓𝐀𝐈𝐍</pre>
 
-  <h2 class="sec">مواقع البوت</h2>
-  <div class="grid">
-    <a class="card" href="http://147.135.213.72:20308/apk">
-      <div class="ic">🛠️</div>
-      <h3>تعديل التطبيقات</h3>
-      <p>تعديل اسم وأيقونة التطبيقات وتوقيعها.</p>
-      <div class="go">افتح <span>←</span></div>
-    </a>
-    <a class="card" href="http://147.135.213.72:20308/remix">
-      <div class="ic">🎬</div>
-      <h3>نسخ المونتاج</h3>
-      <p>قص ودمج وتصدير فيديوهات بسرعة.</p>
-      <div class="go">افتح <span>←</span></div>
-    </a>
-    <a class="card" href="http://147.135.213.72:20308/studio">
-      <div class="ic">🎨</div>
-      <h3>استوديو الحالات</h3>
-      <p>اعمل كروت وحالات جاهزة للنشر.</p>
-      <div class="go">افتح <span>←</span></div>
-    </a>
-    <a class="card" href="http://147.135.213.72:20308/music">
-      <div class="ic">🎧</div>
-      <h3>مزيكا</h3>
-      <p>بحث وتحميل أغاني ومقاطع.</p>
-      <div class="go">افتح <span>←</span></div>
-    </a>
-    <a class="card" href="http://147.135.213.72:20308/islam">
-      <div class="ic">🕌</div>
-      <h3>الموقع الإسلامي</h3>
-      <p>مواقيت الصلاة والقبلة والأذكار.</p>
-      <div class="go">افتح <span>←</span></div>
-    </a>
-    <a class="card" href="http://147.135.213.72:20308/chat">
-      <div class="ic">💬</div>
-      <h3>مساعد سوبرنوفا</h3>
-      <p>مساعد ذكي داخل الموقع.</p>
-      <div class="go">افتح <span>←</span></div>
-    </a>
-  </div>
+<p>
+  <a class="btn" href="http://147.135.213.72:20308/install">نصّب البوت على رقمك</a>
+  <a class="btn ghost" href="http://147.135.213.72:20308/commands">شوف الأوامر</a>
+  <a class="btn ghost" href="http://147.135.213.72:20308/status">حالة الخدمة</a>
+  <a class="btn ghost" href="http://147.135.213.72:20308/v2">صفحة التنصيب v2</a>
+</p>
 
-  <h2 class="sec">صفحات البوت</h2>
-  <div class="grid">
-    <a class="card" href="http://147.135.213.72:20308/commands">
-      <div class="ic">📜</div>
-      <h3>الأوامر</h3>
-      <p>كل أوامر سوبرنوفا بالبحث.</p>
-      <div class="go">افتح <span>←</span></div>
-    </a>
-    <a class="card" href="http://147.135.213.72:20308/cards">
-      <div class="ic">🃏</div>
-      <h3>الكروت</h3>
-      <p>كروت المستوى والبروفايل.</p>
-      <div class="go">افتح <span>←</span></div>
-    </a>
-    <a class="card" href="http://147.135.213.72:20308/games">
-      <div class="ic">🎮</div>
-      <h3>الألعاب</h3>
-      <p>ألعاب الجروب والأسئلة.</p>
-      <div class="go">افتح <span>←</span></div>
-    </a>
-    <a class="card" href="http://147.135.213.72:20308/guard">
-      <div class="ic">🛡️</div>
-      <h3>حماية الجروب</h3>
-      <p>إعدادات الحماية والمشرفين.</p>
-      <div class="go">افتح <span>←</span></div>
-    </a>
-  </div>
+<div class="note">الصفحة دي على GitHub، والبوت نفسه على سيرفر تاني. زرار التنصيب بينقلك لموقع البوت عشان تكمل الخطوات هناك.</div>
 
-  <footer>
-    <span>© سوبرنوفا · فرعون الحاكم</span>
-    <span><a href="https://whatsapp.com/channel/0029Vb9iCJdCxoAy2By0yf11">قناة واتساب</a> · <a href="https://t.me/Alfraon09">المطور</a></span>
-  </footer>
-
+<div class="stats">
+  <div><span class="stat">141</span><span>أمر جاهز</span></div>
+  <div><span class="stat">16</span><span>لعبة</span></div>
+  <div><span class="stat">7</span><span>قسم</span></div>
+  <div><span class="stat">٢</span><span>خطوة للتنصيب</span></div>
 </div>
-</body>
-</html>
+
+<h2>الأقسام</h2>
+<div class="grid">
+  <div class="card"><strong>عام</strong><div class="muted">20 أمر</div></div>
+  <div class="card"><strong>معلومات</strong><div class="muted">17 أمر</div></div>
+  <div class="card"><strong>ألعاب</strong><div class="muted">25 أمر</div></div>
+  <div class="card"><strong>اقتصاد</strong><div class="muted">10 أمر</div></div>
+  <div class="card"><strong>إدارة</strong><div class="muted">22 أمر</div></div>
+  <div class="card"><strong>أدوات</strong><div class="muted">44 أمر</div></div>
+  <div class="card"><strong>تنصيب</strong><div class="muted">3 أمر</div></div>
+</div>
+
+<h2>إزاي تنصّب</h2>
+<div class="card">
+  <p>١. اضغط زرار التنصيب، وهتفتح صفحة التنصيب على موقع البوت.</p>
+  <p>٢. اكتب رقمك بالصيغة الدولية بدون +، واطلب كود الربط.</p>
+  <p>٣. افتح واتساب من نفس الرقم: الأجهزة المرتبطة، ربط جهاز، الربط برقم الهاتف، واكتب الكود.</p>
+  <p class="muted">الكود بيبقى صالح خمس دقايق، ولو خلص تطلب واحد جديد.</p>
+</div>
+
+<footer>قيصر · 𝐊𝐀𝐈𝐒𝐄𝐑 ✦ 𝐂𝐀𝐏𝐓𝐀𝐈𝐍 · كل الحقوق محفوظة</footer>
+</div></body></html>
